@@ -1,0 +1,283 @@
+*{
+    padding: 0rem;
+    margin: 0rem;
+    box-sizing: border-box;
+}
+header{
+    background:linear-gradient(to bottom, rgba(0, 0, 0, 0.742), rgba(0, 0, 0, 0.5)), url("./asset/IN-en-20250721-TRIFECTA-perspective_cadc8408-df6e-4313-a05d-daa9dcac139f_large.jpg") no-repeat center center/cover;
+    width: 100%;
+    height: 140vh;
+}
+header h1{
+    font-size: 4rem;
+    color: white;
+    text-align: center;
+    margin-top: 6rem;
+}
+
+nav {
+    width: 100%;
+    height: 6rem;
+    display: flex;
+    justify-content: space-between;
+      text-decoration: none;
+}
+nav img{
+    height: 5rem;
+    width: 12rem;
+    margin-left: 8rem;
+ 
+    
+}
+.signin{
+    background-color:#141414b6;
+    width: 30rem;
+    height:43rem;
+    margin:auto;
+   color: white;
+   justify-content: center;
+   text-align: center;
+   padding: 2rem;
+   padding-left: 5rem;
+   padding-right: 5rem;
+
+}
+.signin h1{
+    font-size: 3rem;
+    margin-top: 2rem;
+    font-weight: bold;
+    margin-right: 11rem;
+    margin-bottom: 1rem;
+
+}
+.Email-or-phone-number{
+    width:20rem;
+    height:3rem;
+    margin-right: 15rem;
+    margin-bottom: 1rem;
+}
+.Password{
+    width:20rem;
+    height:3rem;
+    margin-right: 15rem;
+    margin-bottom: 1rem;
+}
+    
+
+.inner-Sign-In{
+    width:20rem;
+    height:3rem;
+    margin-right: 15rem;
+    background-color: #e50914;
+    color: white;
+    border: none;
+    border-radius: 0.2rem;
+    cursor: pointer;
+    margin-bottom: .5rem;
+
+}
+.or{
+    margin-right: 2rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.Forgot{
+    
+    text-align: center;
+    color: white;
+    background: none;
+   
+
+}
+.signin-label {
+
+  gap:.1rem;
+  margin-right: 13rem;
+  font-size: 1rem;
+  color: white;
+}
+.New-to-Netflix{
+    margin-left: 40rem;
+    margin-bottom: 1rem;
+}
+#Use-a-Sign-in-Code {
+   width:20rem;
+    height:3rem;
+    
+    margin-right: 15rem;
+    margin-bottom: 1rem;
+}
+
+.Learn-more{
+   margin-right: 13rem;
+}
+.footer{
+      background-color: black;
+      height: 21rem;
+      margin-bottom:0rem;
+      padding-top:.5rem;
+      padding-left: 5rem;
+    padding-right: 5rem;
+}
+.footer-contact{
+    color: white;
+    height: 1rem;
+    /* width: 20rem; */
+
+    margin-top: 3rem;
+    margin-left:5rem;
+}
+.inner-footer{
+display: grid;
+    grid-template-columns: auto auto auto auto;
+    margin-bottom: .5rem;
+    
+
+    
+    color: white;
+   
+
+    margin-top:2rem;
+
+    height: 10rem;
+  
+    
+}
+#footer-contact{
+    color: white;
+    height: 1rem;
+    /* width: 20rem; */
+  
+    margin-top: 3rem;
+     margin-left:5rem;
+}
+.inner-footer a{
+    color: white;
+    
+    padding-left: 5rem;
+    padding-right: 5rem;
+    gap: .5rem;
+    margin-right:0rem;
+    height: 1rem;
+   
+}
+.footer select{
+    background-color:black;
+    color: white;
+    height: 2rem;
+    width: 5rem;
+    padding-top: .5rem;
+   
+   margin-top: -20rem;
+    margin-left:5rem;
+   
+}
+.main-footer p{
+    color: white;
+    font-size: 1rem;
+    margin-top: 1rem;
+    margin-left: 5rem;
+}
+/* .lang{
+    
+    margin-left: 10rem;
+   margin-top:.005rem;
+
+} */
+/* .footer-lang{
+    margin-right: rem;
+    margin-top: 3.5rem;
+   
+} */
+
+/* //responsive design */
+@media (max-width: 768px) {
+    body {
+        background-color: #000;
+        color: white;
+    }
+
+    .signin {
+        width: 90%;
+        margin: auto;
+        padding: 1rem;
+    }
+
+    .signin h1 {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+
+    .Email-or-phone-number{
+         width: 100%;
+        margin-bottom: 1rem;
+        padding: 0.8rem;
+        background-color: #333;
+        border: none;
+        color: white;
+        border-radius: 4px;
+    }
+    .Password{
+         width: 100%;
+        margin-bottom: 1rem;
+        padding: 0.8rem;
+        background-color: #333;
+        border: none;
+        color: white;
+        border-radius: 4px;
+    }
+    .footer-contact p{
+        margin: auto;
+        font-family: .9rem;
+        /* background-color:red; */
+        width: 15rem;
+    }
+    /* #Use-a-Sign-in-Code {
+        width: 100%;
+        margin-bottom: 1rem;
+        padding: 0.8rem;
+        background-color: #333;
+        border: none;
+        color: white;
+        border-radius: 4px;
+    } */
+
+    .Sign-In {
+        width: 100%;
+        padding: 0.8rem;
+        background-color: red;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        font-size: 1rem;
+    }
+
+    .footer {
+        padding: 0rem 0rem;
+        background-color: #141414;
+        padding-right: 1rem;
+        margin-top:2rem;
+    }
+
+    .footer a {
+        color: #b3b3b3;
+       
+        font-size: 0.9rem;
+    }
+
+    .footer a:hover {
+        text-decoration: underline;
+    }
+
+    .footer select {
+        background-color: #000;
+        color: white;
+        border: 1px solid #333;
+        padding: 0.5rem;
+        margin-top: 1rem;
+    }
+    .inner-footer {
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+}

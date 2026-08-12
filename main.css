@@ -1,0 +1,625 @@
+*{
+    padding: 0rem;
+    margin: 0rem;
+    box-sizing: border-box;
+}
+header{
+    background:linear-gradient(to bottom, rgba(0, 0, 0, 0.824), rgba(0, 0, 0, 0.5)), url("./asset/IN-en-20250721-TRIFECTA-perspective_cadc8408-df6e-4313-a05d-daa9dcac139f_large.jpg") no-repeat center center/cover;
+    width: 100%;
+    height: 120vh;
+}
+header h1{
+    font-size: 4rem;
+    color: white;
+    text-align: center;
+    margin-top: 6rem;
+}
+
+nav {
+    width: 100%;
+    height: 6rem;
+   /* background-color: black; */
+    display: flex;
+    justify-content: space-between;
+      text-decoration: none;
+}
+nav img{
+    height: 5rem;
+    width: 12rem;
+    margin-left: 8rem;
+}
+nav button{
+    background-color:red;
+     height: 2rem;
+    width: 4rem;
+    border-radius: .3rem;;
+    margin-right:5rem;
+    text-decoration: none;
+}
+header select{
+    margin-top: 1.5rem;
+    margin-right: 1rem;
+    height: 2rem; 
+    width: 6rem;
+
+}
+.content{
+    text-align: center;
+   margin-bottom: 2rem;
+   width: 40rem;
+   justify-content: center;
+   margin-left: 20rem;
+
+}
+#price{
+    font-size: 1.5rem;
+    color: white;
+    margin-bottom: 2rem;
+   
+}
+#email{
+    font-size:1rem;
+    color: white;
+    margin-bottom:1rem;
+    
+   
+}
+.content input{
+    width: 22rem;
+    height: 3rem;
+    border-radius: .3rem;
+}
+.content button{
+    width: 10rem;
+    height:3rem;
+    border-radius: .3rem;
+   background-color: red;
+}
+.curved-bg {
+    background-color: black;
+    padding: 40px 20px;
+    /* border-top-left-radius: 50% 15%;
+    border-top-right-radius: 50% 15%; */
+    text-align: center;
+    
+}
+
+ .curved-bg h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.trending {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 20px;
+    margin-left: 5rem;
+    margin-right:5rem;
+}
+
+.card {
+    position: relative;
+    flex: 0 0 auto;
+    width: 160px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.number {
+    position: absolute;
+    bottom: -15px;
+    left: -15px;
+    font-size: 60px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+//section-2
+.reasons {
+   padding-left: 3rem;
+   padding-right:3rem;
+    color: white;
+   
+}
+
+.reasons h2 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0071eb; 
+    margin-bottom: 30px;
+    margin-right:1rem;
+    margin-left: 1.5rem;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+     transition: transform 0.3s ease;
+}
+
+.TV {
+    background: linear-gradient(180deg, #1a1a2e, #0d0d1a);
+    border-radius: 16px;
+    padding: 20px;
+    flex: 0 0 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 20rem;
+
+}
+/* .TV:hover {
+    transform: scale(1.1);
+} */
+
+.TV h3 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.TV p {
+    font-size: 20px;
+    color: #ccc;
+    flex-grow: 1;
+    padding-top: 1rem;
+}
+
+.TV img {
+    width: 70px;
+    height: auto;
+    margin-top: 15px;
+   
+   margin-left: 150px;
+
+}
+
+.faq-main{
+   color: white;
+   
+   flex-direction: column;
+   gap: 1rem;
+}
+.faq-main h2{
+    padding-left:1rem;
+    margin-top: 2rem;
+    
+}
+.faq h5{
+    justify-content: space-around;
+    height: 10rem;
+    size: 10rem;
+    
+}
+.faq p {
+   background-color: rgba(63, 62, 62, 0.916);
+   height:5rem;
+   width: 90%;
+   
+   padding-top: 1rem;
+   padding-right: 0rem;
+   color: white;
+   font-size: 2rem;
+}
+.faq{
+   display: flex; 
+  /* padding: 1rem; */
+  margin-top:.5rem;
+   
+}
+.fag img{
+  height: 2rem;
+}
+.faq :hover{
+    transform:scale(1.01);
+    /* background-color: rgba(138, 137, 137, 0.911); */
+}
+.email-signup {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.email-signup input {
+    width: 30rem;
+    height: 4rem;
+    border-radius: .3rem;
+    background-color:black;
+}
+
+.email-signup button {
+    width: 15rem;
+    height: 3.7rem;
+    border-radius: .3rem;
+    background-color: red;
+    color: white;
+    font-size: 1rem;
+}
+.email-signup p{
+    color: white;
+    margin-bottom: 1rem;
+}
+.inner-links{
+
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    margin-bottom: .5rem;
+    color: white;
+    margin-top:2rem;
+    height: 10rem;
+    
+  
+}
+.inner-links a{
+    color: white;
+    
+}
+
+.main-footer p{
+    color: white;
+    font-size: 1.rem;
+    margin-top: 3rem;
+    
+    padding-left: 0rem;
+    width:15rem;
+    margin-left: 7rem;
+
+}
+
+
+.main-lang {
+    margin-top: 1rem;
+    padding: 1rem;
+    
+}
+
+.lang {
+   height: 2rem;
+   width: 6rem;
+    border-radius: 0.3rem;
+    border: 1px solid #ccc;
+    background-color: black;
+    color: white;
+    margin-left:-60rem;
+   
+}
+
+                               /* .responsive */
+
+
+
+@media screen and (max-width: 768px) {
+    *{
+    padding: 0rem;
+    margin: 0rem;
+    box-sizing: border-box;
+}
+  header{
+    background:linear-gradient(to bottom, rgba(0, 0, 0, 0.824), rgba(0, 0, 0, 0.5)), url("./asset/IN-en-20250721-TRIFECTA-perspective_cadc8408-df6e-4313-a05d-daa9dcac139f_large.jpg") no-repeat center center/cover;
+    width: 100%;
+    height: 100vh;
+    
+}
+header h1{
+    font-size: 1.5rem;
+    color: white;
+    text-align: center;
+    /* margin-top: 3rem; */
+    width: 20rem;
+    padding-right:4rem ;
+    
+
+    
+
+}
+nav {
+    width: 100%;
+    height: 2rem;
+   /* background-color: black; */
+    display: flex;
+    justify-content: space-between;
+      text-decoration: none;
+      margin-bottom: 10rem;
+}
+nav img{
+    height: 3rem;
+    width: 6rem;
+    margin-left: 2rem;
+}
+nav button{
+    background-color:red;
+    height: 2rem;
+    width: 4rem;
+    border-radius: .3rem;;
+    margin-right:2rem;
+   
+}
+header select{
+    margin-top: .5rem;
+    margin-right: .5rem;
+    height: 2rem; 
+    width: 3.5rem;
+    font-size: 1rem;
+
+}
+.content{
+    text-align: center;
+ padding-top: 2px;
+   margin: auto;
+   width: 30rem;
+   justify-content: center;
+   /* background-color: brown; */
+   
+   height: 30rem;
+
+}
+.content h1 {
+    font-size:1.7rem;
+    color: white;
+    margin-bottom: 1rem;
+    width: 25rem;
+    padding: 2rem;
+    padding-top: .5px;
+    padding-left: 5rem;
+    height: 3rem;
+    padding-bottom: .5rem;
+   
+   
+}
+.content p{
+    font-size: 1rem;
+    color: white;
+  
+}
+#email{
+    font-size:1.2rem;
+    color: white;
+    margin-bottom:.5rem;
+    
+   
+}
+.content input{
+    width: 15rem;
+    height: 2.5rem;
+    border-radius: .3rem;
+}
+.content button{
+    width: 10rem;
+    height:3rem;
+    border-radius: .3rem;
+   background-color: red;
+}
+.curved-bg {
+    background-color: black;
+    padding: 40px 20px;
+    /* border-top-left-radius: 50% 15%;
+    border-top-right-radius: 50% 15%; */
+    text-align: center;
+    
+}
+
+ .curved-bg h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.trending {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 20px;
+    margin-left: 1rem;
+    margin-right:1rem;
+}
+
+.card {
+    position: relative;
+    flex: 0 0 auto;
+    width: 160px;
+    justify-content: center;
+    
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.number {
+    position: absolute;
+    bottom: -15px;
+    left: -15px;
+    font-size: 60px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+//section-2
+.reasons {
+   /* padding-left: 3rem;
+   padding-right:3rem; */
+    color: white;
+    
+}
+
+.reasons h2 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0071eb; 
+    margin-bottom: 30px;
+    
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+     transition: transform 0.3s ease;
+     margin: 2rem;
+     
+}
+
+.TV {
+    background: linear-gradient(180deg, #1a1a2e, #0d0d1a);
+    border-radius: 16px;
+    padding: 5rem 5rem
+    flex: 0 0 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 15rem;
+    
+    
+    background-color:brown;
+
+}
+/* .TV:hover {
+    transform: scale(1.1);
+} */
+
+.TV h3 {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: white;
+    width:20rem;
+}
+
+.TV p {
+    font-size: 1rem;
+    color: #ccc;
+    flex-grow: 1;
+    padding:0rem;
+   
+}
+
+.TV img {
+    width: 60px;
+    height: auto;
+    margin-top: 15px;
+   
+   margin-left: 250px;
+
+}
+
+.faq-main{
+   color: white;
+   
+   flex-direction: column;
+   gap: 1rem;
+}
+.faq-main h2{
+    padding-left:1rem;
+    margin-top: 2rem;
+    
+}
+.faq p {
+   background-color: rgba(63, 62, 62, 0.916);
+   height:5rem;
+   width: 100%;
+   
+   padding-top: 1rem;
+   padding-right: 0rem;
+   color: white;
+   font-size: 2rem;
+}
+.faq{
+   display: flex; 
+  /* padding: 1rem; */
+  margin-top:.5rem;
+   
+}
+.fag img{
+  height: 2rem;
+}
+.faq :hover{
+    transform:scale(1.01);
+    /* background-color: rgba(138, 137, 137, 0.911); */
+}
+.email-signup {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.email-signup input {
+    width: 30rem;
+    height: 4rem;
+    border-radius: .3rem;
+    background-color:black;
+}
+
+.email-signup button {
+    width: 15rem;
+    height: 3.7rem;
+    border-radius: .3rem;
+    background-color: red;
+    color: white;
+    font-size: 1rem;
+}
+.email-signup p{
+    color: white;
+    margin-bottom: 1rem;
+}
+.footer-links{
+/*     
+    display: grid;
+    grid-template-columns: auto auto auto auto; */
+    display: flex;
+    margin-bottom: .5rem;
+    color: white;
+    margin-top:2rem;
+    height: 10rem;
+  
+}
+.footer-links a{
+    color: white;
+    
+}
+
+.main-footer p{
+    color: white;
+    font-size: 1.rem;
+    margin-top: 3rem;
+    
+    padding-left: 0rem;
+    width:15rem;
+    margin-left: 7rem;
+
+}
+.main-lang {
+    margin-top: 1rem;
+    padding: 1rem;
+    
+}
+
+.lang {
+   height: 2rem;
+   width: 6rem;
+    border-radius: 0.3rem;
+    border: 1px solid #ccc;
+    background-color: black;
+    color: white;
+    margin-left:-60rem;
+   
+}
+
+}
